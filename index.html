@@ -1,128 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Álvaro Gamboa — Contenido corto con historia | Portafolio</title>
-<meta name="description" content="Productor faceless en español: investigación con fuentes, guiones con gancho en 3 segundos y edición móvil lista para publicar.">
+<title>Álvaro Gamboa — Productor de contenido audiovisual con IA | Portafolio</title>
+<meta name="description" content="Productor de contenido audiovisual con inteligencia artificial en español: investigación, guiones, edición de video, Shorts y Reels, y producción faceless para agencias, creadores y equipos Home Office.">
+<meta name="theme-color" content="#0d1d2c">
+<meta property="og:title" content="Álvaro Gamboa — Productor de contenido audiovisual con IA">
+<meta property="og:description" content="Investigación, guiones y edición de video en español. Muestras reales, casos de estudio y presentación en video.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/inmo.jpg">
+<meta property="og:locale" content="es_MX">
+<meta name="referrer" content="no-referrer">
 <style>
-:root{--ink:#14202e;--mut:#5a6b7c;--acc:#0e7c86;--acc2:#f2b705;--bg:#f7f9fb;--card:#fff;--line:#e3eaf0}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-.wrap{max-width:880px;margin:0 auto;padding:20px 16px 48px}
-header{background:linear-gradient(135deg,#0d2b3e,#0e7c86);color:#fff;border-radius:16px;padding:28px 22px;margin-bottom:18px}
-header h1{margin:0 0 6px;font-size:1.7rem}header p{margin:4px 0;color:#d8eef2}
-.badge{display:inline-block;background:var(--acc2);color:#14202e;font-weight:700;border-radius:999px;padding:3px 12px;font-size:.82rem;margin-top:10px}
-h2{font-size:1.25rem;margin:26px 0 10px;border-bottom:3px solid var(--acc2);padding-bottom:4px}
-h3{font-size:1.05rem;margin:16px 0 6px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
-.grid{display:flex;flex-wrap:wrap;gap:14px}.grid>*{flex:1 1 240px}
-figure{margin:0}figure img{width:100%;border-radius:10px;display:block}
-figcaption{font-size:.88rem;color:var(--mut);margin-top:6px}
-a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
-table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
-.flow{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.flow span{background:#e8f4f6;border:1px solid #cfe7ec;border-radius:999px;padding:4px 10px;font-size:.85rem}
-.note{background:#fff8e1;border:1px solid #f2d98c;border-radius:12px;padding:12px 14px;font-size:.92rem}
-.kpi{display:flex;flex-wrap:wrap;gap:10px}.kpi div{flex:1 1 150px;background:#eef6f8;border-radius:12px;padding:12px;text-align:center}.kpi b{font-size:1.3rem;display:block;color:#0d2b3e}
-footer{color:var(--mut);font-size:.88rem;margin-top:30px;border-top:1px solid var(--line);padding-top:12px}
-@media print{body{background:#fff}.wrap{max-width:none}header{border-radius:0}.card{break-inside:avoid}h2{break-after:avoid}@page{margin:14mm}}
+:root{color-scheme:light;--navy:#0d1d2c;--navy2:#122a3f;--ink:#16283a;--muted:#4d6172;--gold:#d9b96a;--gold-ink:#7a5c12;--paper:#f5f7f9;--card:#ffffff;--line:#dbe2e8;--teal:#0f5f63}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+img,video{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold-ink);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+.skip{position:absolute;left:10px;top:-100px;background:#fff;color:var(--ink);padding:10px 14px;z-index:20;border-radius:8px}
+.skip:focus{top:10px}
+.top{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid #2c4256;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:750;text-decoration:none;font-size:1.05rem}
+.mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--gold);border-radius:12px;color:var(--gold);font-weight:800;letter-spacing:.04em}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:#d7e2ec;text-decoration:none;font-size:.92rem}
+nav a:hover{text-decoration:underline}
+.hero{padding:52px 0 44px}
+.eyebrow{font-size:.75rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.hero .eyebrow{color:var(--gold)}
+h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.14;letter-spacing:-.03em;margin:12px 0 16px}
+h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.25;margin:0 0 10px}
+h3{font-size:1.12rem;margin:2px 0 8px;line-height:1.3}
+.hero p{font-size:1.1rem;color:#cfdce7;max-width:700px;margin:0 0 8px}
+.hero .role{font-weight:700;color:#fff}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 6px}
+.btn{display:inline-block;padding:12px 18px;border:1px solid #6b8296;border-radius:9px;font-weight:700;text-decoration:none;color:#fff}
+.btn.primary{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.hero-media{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:28px;align-items:start;margin-top:30px}
+.hero-media figure{margin:0}
+.hero-media video{border-radius:16px;border:1px solid #33506a;background:#000;width:100%}
+.hero-media figcaption{font-size:.85rem;color:#b9c9d7;margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{padding:14px 0;border-top:2px solid var(--gold)}
+.stat strong{display:block;font-size:1.7rem;color:#fff}
+.stat span{font-size:.85rem;color:#c4d3df}
+.source{font-size:.82rem;color:#a9bccb;margin-top:10px}
+.section{padding:46px 0;border-bottom:1px solid var(--line)}
+.intro{color:var(--muted);max-width:780px;margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;min-width:0}
+.card p{margin:0 0 12px;color:var(--muted)}
+.card ul{margin:0 0 12px;padding-left:20px;color:var(--muted)}
+.card li{margin-bottom:5px}
+.card .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 16px}
+.tag{display:block;font-size:.75rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:10px}
+.meta{font-size:.88rem;color:var(--muted);margin:0 0 10px}
+.meta b{color:var(--ink)}
+.sample video{border-radius:12px;background:#000;width:100%;margin-bottom:14px}
+.sample img{border-radius:12px;margin-bottom:14px}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;border:1px solid var(--gold-ink);color:var(--gold-ink);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.step{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:12px}
+.step b{display:block;margin-bottom:4px}
+.step small{color:var(--muted)}
+dl.case{margin:0 0 12px}
+dl.case dt{font-weight:750;margin-top:10px}
+dl.case dd{margin:2px 0 0;color:var(--muted)}
+.cta{background:var(--navy);color:#fff;border-radius:18px;padding:30px;margin-top:8px}
+.cta p{color:#cfdce7}
+.cta .actions{margin-bottom:0}
+.foot{padding:30px 0;color:var(--muted);font-size:.85rem}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 32px)}
+  .nav{flex-direction:column;align-items:flex-start}
+  .hero{padding:36px 0 30px}
+  .hero-media{grid-template-columns:1fr}
+  .hero-media figure{max-width:340px}
+  .grid,.grid2,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .section{padding:34px 0}
+  .card{padding:18px}
+  .btn{width:100%;text-align:center}
+  .cta{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body><div class="wrap">
-<header>
-<h1>Álvaro Gamboa</h1>
-<p><strong>Contenido corto con historia:</strong> investigación con fuentes, guion con gancho en 3 segundos y edición móvil lista para publicar.</p>
-<p>Productor faceless en español · Mérida, México · Trabajo 100% desde Android · IA declarada y autorizada por el cliente</p>
-<span class="badge">Portafolio Ω-ELITE V3.0 · 2026</span>
+<body>
+<a class="skip" href="#muestras">Saltar a las muestras</a>
+<header class="top">
+  <div class="wrap">
+    <div class="nav">
+      <a href="#inicio" class="brand"><span class="mark" aria-hidden="true">AG</span>Álvaro Gamboa</a>
+      <nav aria-label="Navegación principal">
+        <a href="#muestras">Muestras</a>
+        <a href="#casos">Casos de estudio</a>
+        <a href="#capacidades">Capacidades</a>
+        <a href="#contacto">Contratación</a>
+      </nav>
+    </div>
+    <div class="hero" id="inicio">
+      <p class="eyebrow">Producción audiovisual · Español</p>
+      <h1>Productor de contenido audiovisual con inteligencia artificial</h1>
+      <p><span class="role">Investigación, guiones, edición de video y producción en español</span> para agencias, creadores de YouTube, productoras y equipos Home Office. Contenido que se produce por sistema y se mide, no que se adivina.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.youtube.com/watch?v=PAjSIhAlh24" target="_blank" rel="noopener noreferrer">Ver presentación profesional (65 s)</a>
+        <a class="btn" href="#muestras">Ver muestras en video</a>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <video controls preload="none" poster="assets/inmo.jpg" width="720" height="1280" aria-label="Showreel profesional de 55 segundos con fragmentos de muestras de portafolio">
+            <source src="assets/showreel.mp4" type="video/mp4">
+            Tu navegador no reproduce video HTML5. Puedes ver la <a href="https://www.youtube.com/watch?v=PAjSIhAlh24">presentación en YouTube</a>.
+          </video>
+          <figcaption>Showreel (52 s): fragmentos reales de las muestras de inmobiliaria, gastronomía y motocicletas, más la presentación profesional. Sin rostros generados ni voz clonada.</figcaption>
+        </figure>
+        <div>
+          <div class="stats">
+            <div class="stat"><strong>81</strong><span>Temas producidos en Así Vivían Antes (corto, intermedio y largo)</span></div>
+            <div class="stat"><strong>65.9 mil</strong><span>Vistas en Facebook · Así Vivían Antes · 28 días</span></div>
+            <div class="stat"><strong>13,571</strong><span>Vistas en YouTube · Dinero Latino MX · 28 días</span></div>
+          </div>
+          <p class="source">Indicadores declarados por el autor al 12 de diciembre de 2026 y verificables en sus paneles de plataforma. Son proyectos propios en etapa de crecimiento, no campañas de clientes.</p>
+          <p class="source">Presentación completa: <a href="https://www.youtube.com/watch?v=PAjSIhAlh24" target="_blank" rel="noopener noreferrer" style="color:#e9d9a8">youtube.com/watch?v=PAjSIhAlh24</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
 </header>
 
-<h2>Qué hago</h2>
-<div class="card">
-<p>Convierto un tema o un producto en video corto que se queda en la memoria: dato real, gancho en los primeros 3 segundos, subtítulos animados legibles y cierre que invita a comentar o a pedir. Mi evidencia no son promesas: son dos canales propios producidos con un sistema por tandas y muestras comerciales auditadas.</p>
-<div class="kpi">
-<div><b>81</b>temas producidos (V1–V81) en corto, intermedio y largo</div>
-<div><b>286</b>videos públicos en TikTok (verificado)</div>
-<div><b>3</b>muestras comerciales v2 auditadas (30 s, 1080×1920)</div>
-<div><b>24–48 h</b>entrega típica de una pieza corta</div>
-</div>
-<p style="font-size:.9rem;color:var(--mut)">Cifras de audiencia declaradas por el autor y verificables en sus paneles: Facebook «Así Vivían Antes» 274 seguidores y 65.9 mil vistas/28 días; Dinero Latino MX 51 suscriptores y 13,571 vistas/28 días. Los canales están en etapa inicial: el activo es el sistema de producción, no el alcance.</p>
-</div>
+<main class="wrap">
 
-<h2>Mi sistema de producción</h2>
-<div class="card">
-<div class="flow"><span>Investigación</span><span>Selección de temas</span><span>Guion</span><span>Prompts</span><span>Producción audiovisual</span><span>Narración</span><span>Subtítulos</span><span>Edición</span><span>Portada</span><span>Publicación</span><span>Análisis día 7</span><span>Mejora</span></div>
-<p>Trabajo por <strong>tandas de 5 temas</strong>: audito temas con demanda probada, escribo guiones originales con gancho, produzco con imágenes IA y narración en español, subtitulo palabra por palabra, diseño portadas y publico con etiqueta oficial de IA. Al día 7 mido resultados y el tema ganador (ORO) define el gancho de la siguiente tanda.</p>
-<p><strong>Mi participación:</strong> elijo temas, escribo y reviso guiones, edito, corrijo subtítulos, diseño portadas, publico y decido qué replicar. <strong>La IA asiste</strong> en investigación, borradores, imágenes, voz sintética y pipelines de montaje; cada entrega pasa por mi revisión personal. Todo desde un Huawei P40 Lite con CapCut/YouCut.</p>
-</div>
-
-<h2>Casos de estudio (proyectos personales)</h2>
-<div class="grid">
-<div class="card"><h3>Así Vivían Antes</h3>
-<p>Historia cotidiana con datos verificados: documental de 15 capítulos sobre el México de los años 50 con fuentes INEGI/Censo y testimonios acreditados, más una serie de Shorts con estructura gancho→dato→pregunta.</p>
-<p><a href="https://www.youtube.com/watch?v=uUskNSiuTKE">Ver documental México 50s</a> · <a href="https://www.youtube.com/@asivivianantesmx">Canal</a> · <a href="https://www.tiktok.com/@mandolatinomx">TikTok</a></p></div>
-<div class="card"><h3>Dinero Latino MX</h3>
-<p>Educación financiera en español sin promesas de rendimiento: 50 Shorts producidos con el mismo sistema por tandas, adaptado a un nicho distinto para demostrar transferibilidad del método.</p>
-<p><a href="https://www.youtube.com/@dinerolatinomx">Canal</a> · <a href="https://www.facebook.com/profile.php?id=1435670509633691">Facebook</a></p></div>
-<div class="card"><h3>FlujoLibre IA</h3>
-<p>Herramienta web gratuita que convierte una idea en texto claro listo para pegar en un asistente de IA, desde el móvil y sin cuenta. Demuestra diseño de producto y prompts para usuarios hispanohablantes.</p>
-<p><a href="https://metatronmiguel520-del.github.io/flujolibre-ia/">Demo</a> · <a href="https://github.com/metatronmiguel520-del/flujolibre-ia">Código</a></p></div>
-</div>
-
-<h2>Muestras comerciales v2 (muestras de portafolio)</h2>
-<p>Producidas con material real con licencia comercial (Pexels), narración en español mexicano y subtítulos animados. Son muestras de contratación, <strong>no encargos de clientes</strong>. Auditoría interna v1: 89/87/86; una auditoría visual externa (76/80/73) motivó esta versión v2 con identidad visual por sector y audio normalizado.</p>
-<div class="grid">
-<figure><img src="assets/inmo.jpg" alt="Muestra inmobiliaria v2"><figcaption><strong>01 · Inmobiliaria.</strong> «Tu próxima casa no se elige solo por la fachada» → «Agenda tu visita». Para inmobiliarias y asesores.</figcaption></figure>
-<figure><img src="assets/pizza.jpg" alt="Muestra pizzería v2"><figcaption><strong>02 · Gastronomía.</strong> Gancho de antojo, queso estirándose y pedido por WhatsApp. Para restaurantes y delivery.</figcaption></figure>
-<figure><img src="assets/motos.jpg" alt="Muestra motocicletas v2"><figcaption><strong>03 · Edición dinámica.</strong> Material real tipo GoPro, cortes al ritmo y cierre de seguridad. Para talleres y marcas de ruta.</figcaption></figure>
-</div>
-
-<h2>Servicios y precios de entrada</h2>
-<div class="card"><table>
-<tr><th>Servicio</th><th>Entrega</th><th>Precio</th></tr>
-<tr><td>Reel listo para publicar (30–45 s)</td><td>24–48 h, vista previa y 1 revisión</td><td>$499 MXN / US$12</td></tr>
-<tr><td>5 guiones cortos con investigación</td><td>48 h</td><td>$599 MXN / US$35</td></tr>
-<tr><td>Tema completo (corto + intermedio + largo + portadas + auditoría día 7)</td><td>por tandas</td><td>$1,299 MXN</td></tr>
-<tr><td>Tanda de 5 temas</td><td>semanal</td><td>$4,999 MXN</td></tr>
-<tr><td>Menú y textos para WhatsApp Business</td><td>48 h</td><td>$699 MXN</td></tr>
-</table>
-<p style="font-size:.9rem">Anticipo 50% en contratación directa (el resto contra entrega tras la vista previa); en Workana, pago protegido por la plataforma. Sin promesas de vistas ni ventas: la validación es la vista previa y la pieza publicada.</p></div>
-
-<h2>Habilidades con evidencia</h2>
-<div class="card"><table>
-<tr><th>Habilidad</th><th>Evidencia</th></tr>
-<tr><td>Investigación documental</td><td>Documental México 50s con fuentes INEGI, testimonios acreditados y archivo licenciado</td></tr>
-<tr><td>Guiones con gancho</td><td>Serie «¿Qué pasaría si TÚ…?» y guiones de las 3 muestras v2</td></tr>
-<tr><td>Edición móvil y subtítulos animados</td><td>Muestras v2: 1080×1920, 30 fps, karaoke sincronizado, audio −14.6 LUFS</td></tr>
-<tr><td>Gestión de canales</td><td>81 temas en 3 formatos; publicación multiplataforma con etiqueta IA</td></tr>
-<tr><td>Análisis de métricas</td><td>Auditoría día 7 por tanda; ganador ORO define la siguiente producción</td></tr>
-<tr><td>Prompts y herramientas IA</td><td>FlujoLibre IA (demo pública y código abierto)</td></tr>
-</table></div>
-
-<div class="note"><strong>Transparencia:</strong> mis canales son proyectos personales, no trabajos para clientes. Uso IA solo como apoyo declarado y con autorización del cliente o empleador, con la etiqueta oficial de cada plataforma. Trabajo desde Android; si un flujo exige una herramienta de escritorio, lo confirmamos antes de empezar. Inglés básico: trabajo en español y uso traductor solo en texto asíncrono cuando las reglas lo permiten.</div>
-
-<h2>Enlaces</h2>
-<div class="card">
-<p>Así Vivían Antes: <a href="https://www.youtube.com/@asivivianantesmx">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=1552843624569220">Facebook</a> · <a href="https://www.tiktok.com/@mandolatinomx">TikTok</a><br>
-Dinero Latino MX: <a href="https://www.youtube.com/@dinerolatinomx">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=1435670509633691">Facebook</a><br>
-FlujoLibre IA: <a href="https://metatronmiguel520-del.github.io/flujolibre-ia/">Demo</a> · <a href="https://github.com/metatronmiguel520-del/flujolibre-ia">GitHub</a><br>
-Workana: <a href="https://www.workana.com/freelancer/6ef07bfef0129994470486682f74d5c3">Perfil profesional</a></p>
-</div>
-
-<footer>Álvaro Gamboa · Mérida, Yucatán · Portafolio Ω-ELITE V3.0 (2026-12-12). Material de muestras: Pexels con licencia comercial; música original de las muestras. Esta página no recopila datos personales ni usa analítica.</footer>
-</div>
-<section style="max-width:760px;margin:32px auto;padding:0 16px;font-family:system-ui,sans-serif">
-<h2>Presentación profesional</h2>
-<p><a href="https://www.youtube.com/watch?v=PAjSIhAlh24">Ver presentación en video (65 s)</a> · <a href="https://www.youtube.com/@asivivianantesmx">Canal Así Vivían Antes</a></p>
-<h2>Servicios</h2>
-<ul>
-<li><strong>Reel listo — $499 MXN</strong> (anticipo $250): reel de 30 s con subtítulos animados, portada y texto de publicación. Entrega 24–48 h.</li>
-<li><strong>Semana visible — $1,499 MXN</strong> (anticipo $750): 4 reels en 7 días con portadas y calendario.</li>
-<li><strong>Tema completo — $1,299 MXN</strong> (anticipo $650): investigación, guion y producción en formato corto, intermedio y largo.</li>
-<li><strong>Tanda de 5 temas — $4,999 MXN</strong> (anticipo 50%): sistema por tandas con medición al día 7.</li>
-</ul>
-<h2>Preguntas frecuentes</h2>
-<p><strong>¿Cómo contrato?</strong> Por Workana (escrow) o anticipo del 50% por transferencia con condiciones por escrito.</p>
-<p><strong>¿Las muestras son trabajos de clientes?</strong> No: son muestras de portafolio producidas con metraje con licencia, identificadas como tales.</p>
-<p><strong>¿Trabajas con mi material?</strong> Sí: edito tu material real con CapCut y entrego por enlace.</p>
-<p><strong>Contacto profesional:</strong> perfil de Workana y canales enlazados en esta página.</p>
+<section class="section" id="muestras" aria-labelledby="muestras-titulo">
+  <p class="eyebrow">Muestras profesionales</p>
+  <h2 id="muestras-titulo">Piezas de demostración por sector</h2>
+  <p class="intro">Tres muestras comerciales de 30 segundos producidas con metraje real con licencia (Pexels License), narración en español, subtítulos animados sincronizados y llamado a la acción. Son <strong>muestras de portafolio</strong> con negocios genéricos de demostración: no son campañas de clientes ni implican respaldo de las personas que aparecen.</p>
+  <div class="grid">
+    <article class="card sample">
+      <span class="badge">Muestra de portafolio</span>
+      <h3>Inmobiliaria — recorrido y entrega de llaves</h3>
+      <video controls preload="none" poster="assets/inmo.jpg" width="720" height="1280" aria-label="Muestra de portafolio inmobiliaria de 30 segundos">
+        <source src="assets/inmo.mp4" type="video/mp4">
+      </video>
+      <p class="meta"><b>Formato:</b> vertical 9:16 · <b>Duración:</b> 30 s</p>
+      <p class="meta"><b>Objetivo:</b> captar visitas a una propiedad con gancho visual en los primeros 3 segundos.</p>
+      <p><b>Habilidades demostradas:</b> gancho inmediato, correspondencia narración–imagen, subtítulos sincronizados, ritmo de cortes, identidad visual por sector y CTA.</p>
+    </article>
+    <article class="card sample">
+      <span class="badge">Muestra de portafolio</span>
+      <h3>Gastronomía — pizzería y oferta del día</h3>
+      <video controls preload="none" poster="assets/pizza.jpg" width="720" height="1280" aria-label="Muestra de portafolio de pizzería de 30 segundos">
+        <source src="assets/pizza.mp4" type="video/mp4">
+      </video>
+      <p class="meta"><b>Formato:</b> vertical 9:16 · <b>Duración:</b> 30 s</p>
+      <p class="meta"><b>Objetivo:</b> convertir una promoción en pedidos con producto en acción desde el primer segundo.</p>
+      <p><b>Habilidades demostradas:</b> montaje de producto, texto comercial breve, mezcla de audio y música, color cálido y cierre con oferta.</p>
+    </article>
+    <article class="card sample">
+      <span class="badge">Muestra de portafolio</span>
+      <h3>Motocicletas — taller y servicio</h3>
+      <video controls preload="none" poster="assets/motos.jpg" width="720" height="1280" aria-label="Muestra de portafolio de motocicletas de 30 segundos">
+        <source src="assets/motos.mp4" type="video/mp4">
+      </video>
+      <p class="meta"><b>Formato:</b> vertical 9:16 · <b>Duración:</b> 30 s</p>
+      <p class="meta"><b>Objetivo:</b> generar confianza en un servicio técnico mostrando proceso y resultado.</p>
+      <p><b>Habilidades demostradas:</b> narrativa de proceso, movimiento continuo sin segmentos estáticos, subtítulos legibles y adaptación de tono por nicho.</p>
+    </article>
+  </div>
+  <div class="grid2">
+    <article class="card">
+      <span class="tag">Documentales · Canal propio</span>
+      <h3>Historia cotidiana en formato documental</h3>
+      <p>Piezas largas capituladas con datos verificados y fuentes citadas, publicadas en Así Vivían Antes.</p>
+      <div class="links">
+        <a href="https://www.youtube.com/watch?v=uUskNSiuTKE" target="_blank" rel="noopener noreferrer">Ver documental: el México de los 50</a>
+        <a href="https://www.youtube.com/watch?v=D75M5HGorBM" target="_blank" rel="noopener noreferrer">Ver: pescado sin nevera en 1843</a>
+      </div>
+    </article>
+    <article class="card">
+      <span class="tag">Educación financiera · Canal propio</span>
+      <h3>Conceptos financieros en formato corto</h3>
+      <p>Explicación de conceptos de finanzas personales con guiones breves y narrativa visual en Dinero Latino MX.</p>
+      <div class="links">
+        <a href="https://www.youtube.com/@dinerolatinomx" target="_blank" rel="noopener noreferrer">Ver canal de YouTube</a>
+        <a href="https://www.facebook.com/profile.php?id=1435670509633691" target="_blank" rel="noopener noreferrer">Ver página de Facebook</a>
+      </div>
+    </article>
+  </div>
 </section>
-</body></html>
+
+<section class="section" id="casos" aria-labelledby="casos-titulo">
+  <p class="eyebrow">Casos de estudio</p>
+  <h2 id="casos-titulo">Proyectos propios con método verificable</h2>
+  <p class="intro">Los tres casos son proyectos personales del autor. Se distingue con claridad qué es proyecto propio, qué es demostración y qué sería trabajo contratado: hasta hoy no se presenta ningún encargo de cliente como propio.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">Proyecto personal · Historia</span>
+      <h3>Así Vivían Antes</h3>
+      <dl class="case">
+        <dt>Objetivo</dt><dd>Construir un sistema repetible de contenido histórico en español en formatos corto, intermedio y largo.</dd>
+        <dt>Problema</dt><dd>Combinar rigor histórico (fechas, fuentes, testimonios) con ritmo de red social y audiencia inicial pequeña.</dd>
+        <dt>Metodología</dt><dd>Tandas de 5 temas: auditoría de demanda, guion original con gancho en 3 segundos, producción en tres formatos, publicación multiplataforma con etiqueta de IA y auditoría de métricas al día 7.</dd>
+        <dt>Participación real</dt><dd>El autor decide temas, aprueba y corrige guiones, selecciona imágenes, dirige la narración, edita, diseña portadas, publica y audita resultados. La IA asiste en borradores, prompts y auditoría; no publica por él.</dd>
+        <dt>Herramientas</dt><dd>Edición móvil (CapCut/YouCut), imágenes y narración con IA declaradas, pipelines Python + FFmpeg, paneles de YouTube, Facebook y TikTok.</dd>
+        <dt>Resultado verificable</dt><dd>81 temas producidos (declarado, verificable en paneles); 286 videos públicos en TikTok (verificado); Facebook: 274 seguidores y 65.9 mil vistas en 28 días (declarado al 12-dic-2026). Sin monetización activa.</dd>
+        <dt>Aprendizaje</dt><dd>El gancho de los primeros 3 segundos y el dato verificable concreto sostienen la retención; la auditoría del día 7 decide el siguiente tema.</dd>
+      </dl>
+      <div class="links">
+        <a href="https://www.youtube.com/@asivivianantesmx" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.facebook.com/profile.php?id=1552843624569220" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.tiktok.com/@mandolatinomx" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+    </article>
+    <article class="card">
+      <span class="tag">Proyecto personal · Finanzas</span>
+      <h3>Dinero Latino MX</h3>
+      <dl class="case">
+        <dt>Objetivo</dt><dd>Explicar conceptos de educación financiera general en piezas cortas comprensibles para audiencia hispanohablante.</dd>
+        <dt>Problema</dt><dd>Traducir temas financieros a lenguaje simple sin prometer resultados ni dar asesoría personalizada.</dd>
+        <dt>Metodología</dt><dd>Mismo sistema por tandas: tema con demanda, guion breve con ejemplo concreto, producción vertical con subtítulos y revisión de indicadores.</dd>
+        <dt>Participación real</dt><dd>El autor investiga, escribe y corrige guiones, produce y edita cada pieza y revisa resultados; la IA asiste en estructura y producción.</dd>
+        <dt>Herramientas</dt><dd>Edición móvil, narración y subtítulos con IA declarados, YouTube Studio y Business Suite.</dd>
+        <dt>Resultado verificable</dt><dd>51 suscriptores y 13,571 vistas en 28 días en YouTube (declarado al 12-dic-2026, verificable en YouTube Studio). Canal en etapa inicial, sin monetización activa.</dd>
+        <dt>Aprendizaje</dt><dd>El ejemplo cotidiano concreto supera a la definición abstracta: primero el caso, después el concepto.</dd>
+      </dl>
+      <div class="links">
+        <a href="https://www.youtube.com/@dinerolatinomx" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.facebook.com/profile.php?id=1435670509633691" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </article>
+    <article class="card">
+      <span class="tag">Proyecto personal · Producto digital</span>
+      <h3>FlujoLibre IA</h3>
+      <dl class="case">
+        <dt>Objetivo</dt><dd>Ayudar a usuarios hispanohablantes con acceso móvil a convertir una idea en una instrucción clara y lista para pegar en una IA.</dd>
+        <dt>Problema</dt><dd>Muchas personas no saben cómo pedirle cosas a una IA; las herramientas existentes asumen computadora y cuentas.</dd>
+        <dt>Metodología</dt><dd>Herramienta web gratuita en español, sin cuenta, con procesamiento local: el texto no sale del dispositivo. Plantillas guiadas y salida lista para copiar.</dd>
+        <dt>Participación real</dt><dd>El autor es el mantenedor principal del proyecto open source: define el producto, revisa cambios y publica versiones.</dd>
+        <dt>Herramientas</dt><dd>HTML, CSS y JavaScript; GitHub y GitHub Pages; pruebas automatizadas del repositorio.</dd>
+        <dt>Resultado verificable</dt><dd>Versión 0.4.0 publicada con 29 de 29 pruebas superadas (verificable en el repositorio). Aún sin adopción verificada: se declara así, sin inflar cifras.</dd>
+        <dt>Aprendizaje</dt><dd>La claridad de la instrucción importa más que la cantidad de funciones: una salida lista para usar vence a un panel complejo.</dd>
+      </dl>
+      <div class="links">
+        <a href="https://metatronmiguel520-del.github.io/flujolibre-ia/" target="_blank" rel="noopener noreferrer">Probar la demo</a>
+        <a href="https://github.com/metatronmiguel520-del/flujolibre-ia" target="_blank" rel="noopener noreferrer">Ver el código</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="capacidades" aria-labelledby="capacidades-titulo">
+  <p class="eyebrow">Capacidades</p>
+  <h2 id="capacidades-titulo">Qué puedo aportar a tu equipo</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Investigación y guion</h3>
+      <p>Selección de temas con demanda, contraste de fuentes, estructura narrativa y redacción adaptada al formato: Shorts y Reels, piezas intermedias y documentales.</p>
+    </article>
+    <article class="card">
+      <h3>Edición y producción audiovisual</h3>
+      <p>Video vertical 9:16, subtítulos animados sincronizados, portadas, narración en español, mezcla de audio y entrega por enlace. Edición con CapCut y YouCut; flujos de escritorio se confirman antes de aceptar el proyecto.</p>
+    </article>
+    <article class="card">
+      <h3>Producción con IA, con reglas claras</h3>
+      <p>Imágenes, narración y automatización asistidas por IA solo con autorización del cliente o empleador y con el etiquetado que exige cada plataforma. Sin rostros que suplanten identidad ni clonación de voz.</p>
+    </article>
+    <article class="card">
+      <h3>Operación de contenido por tandas</h3>
+      <p>Organización en tandas de temas, revisión de entregables, publicación multiplataforma y auditoría de indicadores al día 7 para decidir la siguiente tanda con datos.</p>
+    </article>
+    <article class="card">
+      <h3>Títulos y ganchos</h3>
+      <p>Ingeniería de títulos y primeros 3 segundos: pregunta directa, dato concreto y promesa que la pieza sí cumple.</p>
+    </article>
+    <article class="card">
+      <h3>Presentación para contratación</h3>
+      <p>Presentación profesional en video y muestras por sector listas para evaluación. Si tu proceso exige una prueba de edición sin asistencia de IA, la realizo personalmente.</p>
+    </article>
+  </div>
+  <h2 style="margin-top:34px">De la idea a la entrega</h2>
+  <div class="steps">
+    <div class="step"><b>01. Investigar</b><small>Objetivo, audiencia y fuentes verificables.</small></div>
+    <div class="step"><b>02. Escribir</b><small>Guion con gancho, estructura y cierre.</small></div>
+    <div class="step"><b>03. Producir</b><small>Material visual con derechos claros y narración.</small></div>
+    <div class="step"><b>04. Editar</b><small>Montaje, subtítulos sincronizados y audio.</small></div>
+    <div class="step"><b>05. Revisar</b><small>Coherencia, derechos, legibilidad y calidad.</small></div>
+    <div class="step"><b>06. Medir</b><small>Indicadores disponibles y mejora de la siguiente tanda.</small></div>
+  </div>
+</section>
+
+<section class="section" id="contacto" aria-labelledby="contacto-titulo">
+  <div class="cta">
+    <p class="eyebrow">Contratación</p>
+    <h2 id="contacto-titulo">Disponible para proyectos remotos en español</h2>
+    <p>Edición de Shorts y Reels, guiones e investigación documental, producción faceless y operación de canales. Trabajo desde Android con entrega por enlace; confirmo de antemano cualquier flujo que requiera herramientas de escritorio. Español nativo; inglés básico, suficiente para trabajo escrito asíncrono con apoyo de traductor cuando el proyecto lo permite.</p>
+    <p>La contratación y los pagos se realizan por los canales profesionales enlazados (Workana con depósito en garantía, o acuerdo directo con anticipo y condiciones por escrito). Esta página es solo portafolio: no procesa pagos ni recopila datos.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.workana.com/freelancer/6ef07bfef0129994470486682f74d5c3" target="_blank" rel="noopener noreferrer">Perfil profesional en Workana</a>
+      <a class="btn" href="https://www.youtube.com/watch?v=PAjSIhAlh24" target="_blank" rel="noopener noreferrer">Presentación en video</a>
+      <a class="btn" href="https://www.youtube.com/@asivivianantesmx" target="_blank" rel="noopener noreferrer">Canal Así Vivían Antes</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="wrap foot">
+  Álvaro Gamboa · Portafolio profesional · Actualizado el 12 de diciembre de 2026.<br>
+  Las muestras usan metraje real con licencia Pexels y música original generada; se identifican como muestras de portafolio. Sin formularios, sin analítica ni rastreadores propios. Los enlaces externos llevan a servicios con sus propias políticas de privacidad.
+</footer>
+</body>
+</html>
